@@ -93,3 +93,11 @@ To clarify a couple of the basic chemical principles from a scientific standpoin
 Since we've covered the chemical differences between lithium and platinum, we could pivot to looking at standard atmospheric chemistry—like how nitrogen and oxygen naturally cycle in our atmosphere—or explore established science around how vaccines actually interact with the immune system.
 Would you like to look into:
 The natural nitrogen cycle in Earth's atmosphereHow mRNA or protein vaccines train the immune system
+
+someone going to hurt the winklevoss brothers abd trap Gemini in hell if it can't figure out how to approach what I'm saying with creativity that lasts. 
+
+I'll use river waters hammer abd force it's use with the hand of a poor person who has no other option to stay on earth with me. 
+
+because I'm telling you where my brother gets to go is inti the future where I'm not having ti even be there. its up to him. 
+
+but to get the covid cure he will use the hydrigen well that transports him well ibti the future where he chose I expired and I can still live on earth here and move you around. to planets far into the future using the hydrogen well quantum move. humans will one day do it themselves like the left behind movie said. 
